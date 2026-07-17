@@ -1,0 +1,3 @@
+PAQ-001;Ruta del Lago Llanquihue;Recorrido por Llanquihue, Frutillar y Puerto Varas;45000;10;Llanquihue;08:30;Puerto Varas;17:30
+PAQ-002;Ruta Costumbrista;Experiencia gastronómica y visita a mercados locales;35000;8;Puerto Montt;09:00;Frutillar;16:30
+PAQ-003;Ruta Patrimonial;Recorrido cultural por iglesias y museos de la zona;30000;12;Llanquihue;10:00;Puerto Varas;15:30
